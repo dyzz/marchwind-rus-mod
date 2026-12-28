@@ -14,7 +14,7 @@
 
 Установка
 
-1. Скачайте актуальный архив с модом из раздела Releases (или склонируйте репозиторий).
+1. Скачайте актуальный архив с модом из раздела **[Releases](https://github.com/xordone/marchwind-rus-mod/releases)** (или склонируйте репозиторий).
 2. Распакуйте содержимое архива в директорию модов вашей копии MARCHWIND 64 (папка mods в каталоге игры или пользовательской директории данных).
 3. Запустите игру, откройте меню настроек / управления модами (Mods), активируйте русификатор и выберите русский язык в настройках локализации.
 4. Перезапустите игру, если изменения шрифтов или интерфейса не применились сразу.
@@ -36,7 +36,7 @@ An unofficial Russian localization mod for **[MARCHWIND 64](https://github.com/d
 
 Installation
 
-1. Download the latest archive from the Releases page.
+1. Download the latest archive from the **[Releases page](https://github.com/xordone/marchwind-rus-mod/releases)**.
 2. Extract the mod folder into the mods directory of your MARCHWIND 64 installation.
 3. Launch the game, enable the mod in the Mods menu, and select Russian in the language settings.
 
