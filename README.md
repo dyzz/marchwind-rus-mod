@@ -1,7 +1,7 @@
 
 Русификатор для MARCHWIND 64 (Super Robot Wars 64)
 
-Неофициальный мод с переводом на русский язык для MARCHWIND 64 (srw64-recomp) — нативной ПК/консольной рекомпиляции классической тактической RPG Super Robot Wars 64 (Nintendo 64).
+Неофициальный мод с переводом на русский язык для **[MARCHWIND 64](https://github.com/dyzz/srw64-recomp)** (`srw64-recomp`) — нативной ПК/консольной рекомпиляции классической тактической RPG Super Robot Wars 64 (Nintendo 64).
 
 Статус перевода
 
@@ -9,7 +9,7 @@
 
 Требования
 
-• Установленная версия MARCHWIND 64 (рекомендуется актуальный релиз с поддержкой языковых модов).
+• Установленная версия **[MARCHWIND 64](https://github.com/dyzz/srw64-recomp)** (рекомендуется актуальный релиз с поддержкой языковых модов).
 • Оригинальный японский образ игры (ROM) Super Robot Wars 64 (в комплект мода не входит).
 
 Установка
@@ -30,9 +30,9 @@
 • Оригинальная игра Super Robot Wars 64 принадлежит Banpresto / Bandai Namco Entertainment.
 • Проект MARCHWIND 64 (srw64-recomp) разработан dyzz и сообществом контрибьюторов.
 
-Russian Language Mod for MARCHWIND 64 (Super Robot Wars 64)
+Russian Language Mod for **[MARCHWIND 64](https://github.com/dyzz/srw64-recomp)** (Super Robot Wars 64)
 
-An unofficial Russian localization mod for MARCHWIND 64 (srw64-recomp), the native recompilation of Super Robot Wars 64 (N64).
+An unofficial Russian localization mod for **[MARCHWIND 64](https://github.com/dyzz/srw64-recomp)** (`srw64-recomp`), the native recompilation of Super Robot Wars 64 (N64).
 
 Installation
 
