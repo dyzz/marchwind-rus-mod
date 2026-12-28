@@ -1,0 +1,14 @@
+{
+  "schema": "srw64.mod.v1",
+  "id": "pxl.russian",
+  "version": "0.1.0",
+  "name": {
+    "ru": "pxl",
+    "en": "pxl language"
+  },
+  "description": {
+    "ru": "pxl",
+    "en": "Adds pxl as a reading language."
+  },
+  "authors": []
+}
