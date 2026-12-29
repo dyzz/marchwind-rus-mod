@@ -1,0 +1,6 @@
+{
+  "schema": "srw64.language.v1",
+  "locale": "ru",
+  "name": "pxl",
+  "fallback": "en"
+}
